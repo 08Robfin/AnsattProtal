@@ -1,4 +1,5 @@
 # AnsattPortalen - CAROB AS
+> This is an old school project created for educational purposes. It is no longer actively developed or maintained.
 
 ## Om prosjektet
 
